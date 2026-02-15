@@ -1,0 +1,1 @@
+Tein ohjelman toimimaan VS Codessa käyttämällä VS Coden Live Server extensioniä. 
